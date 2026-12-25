@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680" role="img" aria-label="Dark topographic contours and architectural north compass, SPA New Delhi B.Arch">
+  <defs>
+    <pattern id="topo-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#F2EDE2" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Drafting ink ground -->
+  <rect width="600" height="680" fill="#141210"/>
+  <rect width="600" height="680" fill="url(#topo-grid)"/>
+
+  <!-- Topographic contour bands (contoured Himalayan & ridge geometry) -->
+  <g fill="none" stroke="#F2EDE2" stroke-linecap="round">
+    <path d="M-40 120 C70 70, 175 45, 290 62 C415 80, 505 22, 640 86" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M-40 165 C65 112, 165 92, 285 106 C410 122, 510 68, 640 128" stroke-opacity="0.34" stroke-width="1.4"/>
+    <path d="M-40 218 C75 162, 160 144, 282 152 C412 162, 508 118, 640 174" stroke-opacity="0.52" stroke-width="1.8"/>
+    <path d="M-30 278 C90 212, 175 186, 294 196 C418 206, 512 168, 635 225" stroke-opacity="0.26" stroke-width="1.1"/>
+    <path d="M-30 342 C82 288, 165 244, 286 246 C408 248, 502 222, 635 282" stroke-opacity="0.32" stroke-width="1.3"/>
+    <path d="M-30 412 C94 358, 188 338, 304 344 C422 350, 514 310, 640 364" stroke-opacity="0.54" stroke-width="1.8"/>
+    <path d="M-30 478 C95 422, 198 408, 315 416 C432 424, 520 384, 640 434" stroke-opacity="0.28" stroke-width="1.2"/>
+    <path d="M-30 546 C102 488, 210 474, 326 488 C438 502, 526 460, 640 508" stroke-opacity="0.22" stroke-width="1.1"/>
+    <path d="M-20 618 C110 564, 218 552, 336 566 C450 580, 534 544, 635 588" stroke-opacity="0.18" stroke-width="1.1"/>
+
+    <!-- Closed ridge contours framing the compass -->
+    <path d="M126 300 C124 205, 205 144, 302 146 C398 148, 476 208, 474 302 C472 396, 396 456, 298 454 C202 452, 128 394, 126 300 Z" stroke-opacity="0.34" stroke-width="1.3"/>
+    <path d="M164 300 C162 226, 224 180, 302 182 C380 184, 438 230, 436 302 C434 374, 378 418, 298 416 C222 414, 166 372, 164 300 Z" stroke-opacity="0.62" stroke-width="1.8"/>
+    <path d="M204 300 C204 248, 246 216, 301 218 C356 220, 398 252, 396 302 C394 352, 354 384, 299 382 C246 380, 204 350, 204 300 Z" stroke-opacity="0.28" stroke-width="1.1"/>
+  </g>
+
+  <!-- Subtle Ochre datum contour -->
+  <path d="M88 300 C86 184, 184 110, 302 112 C422 114, 514 190, 512 302 C510 416, 418 492, 298 490 C182 488, 90 414, 88 300 Z" fill="none" stroke="#E8B24B" stroke-opacity="0.48" stroke-width="1.4" stroke-dasharray="6 5"/>
+
+  <!-- Full-span drafting axes -->
+  <g stroke="#F2EDE2" stroke-opacity="0.24" stroke-width="1">
+    <line x1="300" y1="42" x2="300" y2="554"/>
+    <line x1="48" y1="300" x2="552" y2="300"/>
+  </g>
+
+  <!-- Architectural North Compass Rose -->
+  <g transform="translate(300 300)">
+    <!-- Outer graduated azimuth ring -->
+    <circle r="118" fill="#141210" fill-opacity="0.72" stroke="#F2EDE2" stroke-width="2"/>
+    <circle r="104" fill="none" stroke="#F2EDE2" stroke-opacity="0.4" stroke-width="1"/>
+    <circle r="64" fill="none" stroke="#F2EDE2" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Cardinal & intercardinal ticks -->
+    <g stroke="#F2EDE2" stroke-width="1.8">
+      <line x1="0" y1="-118" x2="0" y2="-134"/>
+      <line x1="0" y1="118" x2="0" y2="132"/>
+      <line x1="-118" y1="0" x2="-132" y2="0"/>
+      <line x1="118" y1="0" x2="132" y2="0"/>
+    </g>
+    <g stroke="#F2EDE2" stroke-opacity="0.65" stroke-width="1.2">
+      <line x1="74" y1="-74" x2="84" y2="-84"/>
+      <line x1="-74" y1="-74" x2="-84" y2="-84"/>
+      <line x1="74" y1="74" x2="84" y2="84"/>
+      <line x1="-74" y1="74" x2="-84" y2="84"/>
+    </g>
+
+    <!-- Drafting North Pointer (split solid ochre + hollow travertine) -->
+    <polygon points="0,-96 24,26 0,8" fill="#E8B24B" stroke="#E8B24B" stroke-width="1.5" stroke-linejoin="miter"/>
+    <polygon points="0,-96 -24,26 0,8" fill="#141210" stroke="#F2EDE2" stroke-width="2" stroke-linejoin="miter"/>
+
+    <!-- South counter-needle -->
+    <polygon points="0,84 10,16 0,8 -10,16" fill="none" stroke="#F2EDE2" stroke-opacity="0.65" stroke-width="1.4"/>
+
+    <!-- Center pin -->
+    <circle r="5.5" fill="#141210" stroke="#F2EDE2" stroke-width="2"/>
+    <circle r="2" fill="#E8B24B"/>
+
+    <!-- Cardinal markers -->
+    <text x="0" y="-142" text-anchor="middle" fill="#E8B24B" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" letter-spacing="2">N</text>
+    <text x="144" y="5" text-anchor="middle" fill="#F2EDE2" fill-opacity="0.7" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13">E</text>
+    <text x="-144" y="5" text-anchor="middle" fill="#F2EDE2" fill-opacity="0.7" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13">W</text>
+    <text x="0" y="150" text-anchor="middle" fill="#F2EDE2" fill-opacity="0.7" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13">S</text>
+  </g>
+
+  <!-- Corner elevation callouts (safe zone) -->
+  <g fill="#F2EDE2" fill-opacity="0.58" font-family="monospace" font-size="12" letter-spacing="1.2">
+    <text x="64" y="92">+216.0M</text>
+    <text x="536" y="92" text-anchor="end">28°37'N 77°14'E</text>
+  </g>
+
+  <!-- Architectural title plate inside safe zone -->
+  <g transform="translate(64 548)">
+    <line x1="0" y1="0" x2="472" y2="0" stroke="#F2EDE2" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="0" y="14" width="10" height="10" fill="#E8B24B"/>
+    <text x="20" y="24" fill="#F2EDE2" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" letter-spacing="2.4">SPA NEW DELHI · B.ARCH</text>
+    <text x="472" y="24" text-anchor="end" fill="#E8B24B" font-family="monospace" font-size="13" letter-spacing="1">01</text>
+  </g>
+</svg>

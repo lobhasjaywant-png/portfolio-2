@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680" role="img" aria-label="Black and white heritage measured elevation of Gohar Mahal Diwan-i-Aam with cusped arches at 1 to 50 scale">
+  <!-- Archival museum-board paper ground -->
+  <rect width="600" height="680" fill="#F2EDE2"/>
+
+  <!-- Subtle architectural border frame & drafting registration ticks -->
+  <rect x="44" y="54" width="512" height="572" fill="none" stroke="#141210" stroke-opacity="0.22" stroke-width="1"/>
+  <line x1="300" y1="68" x2="300" y2="516" stroke="#141210" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="10 5 2 5"/>
+  <text x="308" y="84" fill="#141210" fill-opacity="0.6" font-family="monospace" font-size="11">CL</text>
+
+  <!-- Top dimension line -->
+  <g stroke="#141210" stroke-width="1" fill="#141210" font-family="monospace" font-size="11">
+    <line x1="84" y1="108" x2="516" y2="108"/>
+    <line x1="84" y1="101" x2="84" y2="115"/>
+    <line x1="170" y1="103" x2="170" y2="113"/>
+    <line x1="256" y1="103" x2="256" y2="113"/>
+    <line x1="344" y1="103" x2="344" y2="113"/>
+    <line x1="430" y1="103" x2="430" y2="113"/>
+    <line x1="516" y1="101" x2="516" y2="115"/>
+    <text x="300" y="102" text-anchor="middle">14,400 MM · DIWAN-I-AAM ELEVATION</text>
+  </g>
+
+  <!-- GOHAR MAHAL MEASURED ELEVATION LINEWORK -->
+  <g fill="none" stroke="#141210" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Crown Chhatri Cupolas (Left, Center, Right) -->
+    <!-- Center pavilion cupola -->
+    <path d="M266 190 Q268 156 300 144 Q332 156 334 190 Z" fill="#141210" fill-opacity="0.07" stroke-width="2"/>
+    <line x1="300" y1="126" x2="300" y2="144" stroke-width="2"/>
+    <circle cx="300" cy="133" r="3" fill="#141210"/>
+    <rect x="260" y="190" width="80" height="8" fill="#F2EDE2" stroke-width="1.6"/>
+    <!-- Left chhatri -->
+    <path d="M114 214 Q116 190 136 180 Q156 190 158 214 Z" fill="#141210" fill-opacity="0.06" stroke-width="1.8"/>
+    <line x1="136" y1="168" x2="136" y2="180" stroke-width="1.6"/>
+    <!-- Right chhatri -->
+    <path d="M442 214 Q444 190 464 180 Q484 190 486 214 Z" fill="#141210" fill-opacity="0.06" stroke-width="1.8"/>
+    <line x1="464" y1="168" x2="464" y2="180" stroke-width="1.6"/>
+
+    <!-- Parapet Kangura Merlons & Upper Cornice -->
+    <rect x="84" y="214" width="432" height="16" fill="#F2EDE2" stroke-width="2"/>
+    <path d="M90 214 L96 205 L102 214 M114 214 L120 205 L126 214 M138 214 L144 205 L150 214 M162 214 L168 205 L174 214 M186 214 L192 205 L198 214 M210 214 L216 205 L222 214 M234 214 L240 205 L246 214 M354 214 L360 205 L366 214 M378 214 L384 205 L390 214 M402 214 L408 205 L414 214 M426 214 L432 205 L438 214 M450 214 L456 205 L462 214 M474 214 L480 205 L486 214 M498 214 L504 205 L510 214" stroke-width="1.3"/>
+
+    <!-- Projecting Chhajja Eaves + Bracket Course -->
+    <polygon points="74,244 526,244 516,230 84,230" fill="#141210" fill-opacity="0.1" stroke-width="2"/>
+    <line x1="84" y1="254" x2="516" y2="254" stroke-width="1.5"/>
+    <!-- Rhythmic corbel brackets under chhajja -->
+    <path d="M96 244v10 M116 244v10 M136 244v10 M156 244v10 M176 244v10 M196 244v10 M216 244v10 M236 244v10 M256 244v10 M276 244v10 M300 244v10 M324 244v10 M344 244v10 M364 244v10 M384 244v10 M404 244v10 M424 244v10 M444 244v10 M464 244v10 M484 244v10 M504 244v10" stroke-width="1.2"/>
+
+    <!-- Main Arcade Wall Envelope -->
+    <rect x="84" y="254" width="432" height="196" fill="#F2EDE2" stroke-width="2.2"/>
+
+    <!-- Upper Jali Spandrel Band -->
+    <line x1="84" y1="286" x2="516" y2="286" stroke-width="1.4"/>
+    <g stroke-width="0.9" stroke-opacity="0.65">
+      <rect x="98" y="262" width="58" height="16"/>
+      <rect x="184" y="262" width="58" height="16"/>
+      <rect x="270" y="262" width="60" height="16"/>
+      <rect x="358" y="262" width="58" height="16"/>
+      <rect x="444" y="262" width="58" height="16"/>
+      <line x1="112" y1="262" x2="112" y2="278"/><line x1="127" y1="262" x2="127" y2="278"/><line x1="142" y1="262" x2="142" y2="278"/>
+      <line x1="198" y1="262" x2="198" y2="278"/><line x1="213" y1="262" x2="213" y2="278"/><line x1="228" y1="262" x2="228" y2="278"/>
+      <line x1="285" y1="262" x2="285" y2="278"/><line x1="300" y1="262" x2="300" y2="278"/><line x1="315" y1="262" x2="315" y2="278"/>
+      <line x1="372" y1="262" x2="372" y2="278"/><line x1="387" y1="262" x2="387" y2="278"/><line x1="402" y1="262" x2="402" y2="278"/>
+      <line x1="458" y1="262" x2="458" y2="278"/><line x1="473" y1="262" x2="473" y2="278"/><line x1="488" y1="262" x2="488" y2="278"/>
+    </g>
+
+    <!-- Five Multi-Foil Cusped Mughal-Maratha Arches -->
+    <!-- Bay 1 (x: 96..158) -->
+    <path d="M96 450 V346 C96 338 103 336 105 329 C104 321 112 318 115 312 C116 304 124 303 127 297 C130 303 138 304 139 312 C142 318 150 321 149 329 C151 336 158 338 158 346 V450 Z" fill="#141210" fill-opacity="0.88" stroke-width="1.8"/>
+    <!-- Bay 2 (x: 182..244) -->
+    <path d="M182 450 V346 C182 338 189 336 191 329 C190 321 198 318 201 312 C202 304 210 303 213 297 C216 303 224 304 225 312 C228 318 236 321 235 329 C237 336 244 338 244 346 V450 Z" fill="#141210" fill-opacity="0.88" stroke-width="1.8"/>
+    <!-- Bay 3 Central Grand Arch (x: 266..334) -->
+    <path d="M266 450 V342 C266 333 274 331 276 323 C275 314 284 311 287 304 C289 296 297 295 300 288 C303 295 311 296 313 304 C316 311 325 314 324 323 C326 331 334 333 334 342 V450 Z" fill="#141210" stroke-width="2"/>
+    <!-- Bay 4 (x: 356..418) -->
+    <path d="M356 450 V346 C356 338 363 336 365 329 C364 321 372 318 375 312 C376 304 384 303 387 297 C390 303 398 304 399 312 C402 318 410 321 409 329 C411 336 418 338 418 346 V450 Z" fill="#141210" fill-opacity="0.88" stroke-width="1.8"/>
+    <!-- Bay 5 (x: 442..504) -->
+    <path d="M442 450 V346 C442 338 449 336 451 329 C450 321 458 318 461 312 C462 304 470 303 473 297 C476 303 484 304 485 312 C488 318 496 321 495 329 C497 336 504 338 504 346 V450 Z" fill="#141210" fill-opacity="0.88" stroke-width="1.8"/>
+
+    <!-- Double Fluted Columns & Capitals between Bays -->
+    <g stroke-width="1.4" fill="#F2EDE2">
+      <rect x="163" y="346" width="14" height="104"/>
+      <rect x="160" y="340" width="20" height="6"/>
+      <rect x="248" y="346" width="14" height="104"/>
+      <rect x="245" y="340" width="20" height="6"/>
+      <rect x="338" y="346" width="14" height="104"/>
+      <rect x="335" y="340" width="20" height="6"/>
+      <rect x="423" y="346" width="14" height="104"/>
+      <rect x="420" y="340" width="20" height="6"/>
+    </g>
+
+    <!-- Stepped Plinth Base & Ground Hatching -->
+    <rect x="74" y="450" width="452" height="16" fill="#F2EDE2" stroke-width="2.2"/>
+    <rect x="64" y="466" width="472" height="18" fill="#141210" fill-opacity="0.1" stroke-width="2.2"/>
+    <line x1="48" y1="484" x2="552" y2="484" stroke-width="3"/>
+  </g>
+
+  <!-- Architectural Bar Scale (1:50) -->
+  <g transform="translate(64 510)">
+    <rect x="0" y="0" width="28" height="6" fill="#141210"/>
+    <rect x="28" y="0" width="28" height="6" fill="none" stroke="#141210" stroke-width="1.2"/>
+    <rect x="56" y="0" width="28" height="6" fill="#141210"/>
+    <rect x="84" y="0" width="56" height="6" fill="none" stroke="#141210" stroke-width="1.2"/>
+    <text x="0" y="20" fill="#141210" font-family="monospace" font-size="10.5">0</text>
+    <text x="56" y="20" fill="#141210" font-family="monospace" font-size="10.5">2</text>
+    <text x="140" y="20" fill="#141210" font-family="monospace" font-size="10.5" text-anchor="end">5M</text>
+    <text x="472" y="14" text-anchor="end" fill="#141210" fill-opacity="0.7" font-family="monospace" font-size="11">BHOPAL · HERITAGE DOC</text>
+  </g>
+
+  <!-- Safe-zone architectural caption plate -->
+  <g transform="translate(64 562)">
+    <line x1="0" y1="0" x2="472" y2="0" stroke="#141210" stroke-width="1.6"/>
+    <rect x="0" y="14" width="10" height="10" fill="#141210"/>
+    <text x="20" y="24" fill="#141210" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14.5" letter-spacing="1.7">GOHAR MAHAL · DIWAN-I-AAM · 1:50</text>
+  </g>
+</svg>

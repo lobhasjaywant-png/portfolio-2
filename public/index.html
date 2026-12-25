@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      try {
+        var desc = Object.getOwnPropertyDescriptor(window, 'fetch');
+        if (desc && typeof desc.get === 'function' && !desc.set && desc.configurable) {
+          Object.defineProperty(window, 'fetch', {
+            get: desc.get,
+            set: function () {},
+            enumerable: desc.enumerable,
+            configurable: true
+          });
+        }
+      } catch (e) {}
+      window.addEventListener('error', function (event) {
+        if (event && typeof event.filename === 'string' && event.filename.indexOf('chrome-extension://') === 0) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+        }
+      }, true);
+    })();
+  </script>
+  <title>Lobhas Jaywant — Architectural Portfolio</title>
+  <meta name="description" content="Interactive architectural and computational design portfolio for Lobhas Jaywant (SPA New Delhi), featuring project monographs, parametric demos, and field notes.">
+  <meta property="og:title" content="Lobhas Jaywant — Architectural Portfolio">
+  <meta property="og:description" content="Interactive architectural and computational design portfolio for Lobhas Jaywant (SPA New Delhi), featuring project monographs, parametric demos, and field notes.">
+  <meta name="theme-color" content="#E8B24B">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Lobhas Jaywant",
+      "jobTitle": "Architectural & Computational Designer",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "School of Planning and Architecture, New Delhi"
+      },
+      "knowsAbout": ["Architecture", "BIM", "Revit", "Rhino", "Grasshopper", "Computational Design", "Passive Climate Design"]
+    }
+  }
+  </script>
+</head>
+<body>
+  <main class="wall grid-layer" id="wall" aria-label="Portfolio. Choose any panel to turn it over.">
+    <div class="col col-1">
+      <h1 class="h1-wrap"><button type="button" class="tile tile--pink tile--intro" data-i="0" data-topic="intro" data-area="name" aria-label="Lobhas Jaywant, introduction">
+        <span class="meta"><span>New Delhi, IN</span><time class="clock" id="ist-clock">00:00</time></span>
+        <span class="big intro-big">LOBHAS<br>JAYWANT<span class="burst" aria-hidden="true"></span></span>
+        <span class="hint">Tap any tile to flip it</span>
+      </button></h1>
+      <button type="button" class="tile tile--photo tile--about" data-i="1" data-topic="about" data-area="face" aria-label="About Lobhas Jaywant, SPA New Delhi">
+        <img src="plates/about-topo.svg" alt="Dark topographic contours and architectural north compass for SPA New Delhi B.Arch">
+      </button>
+    </div>
+
+    <div class="col col-2">
+      <button type="button" class="tile tile--paper tile--craft" data-i="2" data-topic="craft" data-area="craft" aria-label="Architectural craft and computational practice">
+        <span>Architect<br>shaping<br>buildings,<br>BIM tools &amp;<br>interactive<br>systems.</span>
+      </button>
+      <button type="button" class="tile tile--photo tile--tape" data-i="3" data-topic="tape" data-area="tape" aria-label="Play Bay Rhythm, architectural rhythm and Stackup tower study">
+        <img src="plates/stackup-tower.svg" alt="Isometric parametric diagrid high-rise tower on blueprint cobalt grid, Stackup High-Rise plus B2">
+      </button>
+      <button type="button" class="tile tile--orange tile--wave" data-i="4" data-topic="wave" data-area="wave" aria-label="Live demos, parametric louver profile">
+        <svg class="waveform" id="home-waveform" viewBox="0 0 240 78" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <span>Live demos</span>
+      </button>
+    </div>
+
+    <div class="col col-3">
+      <button type="button" class="tile tile--blue tile--work" data-i="5" data-topic="work" data-area="work" aria-label="Selected work, five architectural projects">
+        <span class="cut" aria-hidden="true"></span>
+        <span class="meta work-meta"><span>Projects</span><span class="circle">05</span></span>
+        <span class="big work-big">SELECTED<br>WORK</span>
+      </button>
+      <button type="button" class="tile tile--photo tile--skate" data-i="6" data-topic="skate" data-area="skate" aria-label="Play Damping Study and inspect Gohar Mahal measured elevation">
+        <img src="plates/gohar-mahal.svg" alt="Black and white heritage measured elevation of Gohar Mahal Diwan-i-Aam at 1 to 50 scale with cusped arches">
+      </button>
+    </div>
+
+    <div class="col col-4">
+      <button type="button" class="tile tile--green tile--stack" data-i="7" data-topic="stack" data-area="stack" aria-label="My architectural and computational stack">
+        <span class="symbol" aria-hidden="true">
+          <svg viewBox="0 0 220 104" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter">
+            <path d="M18 92L110 14L202 92Z"/>
+            <path d="M110 14V92"/>
+            <path d="M64 53L110 92L156 53"/>
+          </svg>
+        </span>
+        <span>Stack</span>
+      </button>
+      <button type="button" class="tile tile--paper tile--notes" data-i="8" data-topic="notes" data-area="notes" aria-label="Architectural field notes, two essays">
+        <span class="notes-head">Notes</span>
+        <span class="entry"><span class="num">01</span><span>Passive walls<br>in Shimla</span></span>
+        <span class="entry"><span class="num">02</span><span>Automating<br>high-rise<br>codes</span></span>
+      </button>
+      <button type="button" class="tile tile--pink tile--github" data-i="9" data-topic="github" data-area="git" aria-label="GitHub repositories">
+        <span>GitHub</span>
+        <span class="barcode" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="col col-5">
+      <button type="button" class="tile tile--orange tile--years" data-i="10" data-topic="years" data-area="years" aria-label="SPA Delhi, 2024 to 2029">
+        <span class="big years-big"><span>24</span><span class="rule" aria-hidden="true"></span><span>29</span></span>
+        <span>SPA Delhi</span>
+      </button>
+      <button type="button" class="tile tile--photo tile--off" data-i="11" data-topic="off" data-area="off" aria-label="Making lab: pottery, 3D print and craft">
+        <img src="plates/making-lab.svg" alt="Ceramic pottery rings and 3D-printed parametric ribs on kiln terracotta, Pottery 3D Print Craft">
+      </button>
+      <button type="button" class="tile tile--blue tile--hello" data-i="12" data-topic="hello" data-area="hello" aria-label="Say hello, contact and internships">
+        <span class="big hello-big">SAY<br>HELLO.</span>
+        <span class="meta">India &amp; Global studios</span>
+      </button>
+    </div>
+  </main>
+
+  <section class="spread grid-layer" id="spread" role="region" hidden></section>
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="stories.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

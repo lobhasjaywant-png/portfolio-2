@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680" role="img" aria-label="Ceramic pottery rings and 3D-printed parametric ribs on kiln terracotta, Pottery 3D Print Craft">
+  <!-- Kiln Terracotta ground -->
+  <rect width="600" height="680" fill="#D94E2A"/>
+
+  <!-- Subtle drafting crosshairs -->
+  <g stroke="#141210" stroke-opacity="0.28" stroke-width="1.2">
+    <line x1="72" y1="88" x2="96" y2="88"/><line x1="84" y1="76" x2="84" y2="100"/>
+    <line x1="504" y1="88" x2="528" y2="88"/><line x1="516" y1="76" x2="516" y2="100"/>
+    <line x1="300" y1="72" x2="300" y2="520" stroke-dasharray="5 6"/>
+  </g>
+
+  <!-- Wheel-Thrown Ceramic Pottery Concentric Rings (upper-left focal) -->
+  <g transform="translate(248 258)">
+    <!-- Outer thrown stoneware rim -->
+    <circle r="154" fill="#141210"/>
+    <circle r="142" fill="#F2EDE2"/>
+    <circle r="126" fill="#D94E2A"/>
+    <circle r="112" fill="#141210"/>
+    <circle r="96" fill="#E8B24B"/>
+    <circle r="80" fill="#141210"/>
+    <circle r="66" fill="#F2EDE2"/>
+    <circle r="50" fill="#D94E2A"/>
+    <circle r="36" fill="#141210"/>
+    <circle r="22" fill="#F2EDE2"/>
+    <circle r="9" fill="#141210"/>
+
+    <!-- Fine lathe throwing grooves -->
+    <g fill="none" stroke="#141210" stroke-opacity="0.45" stroke-width="1.1">
+      <circle r="134"/>
+      <circle r="88"/>
+      <circle r="58"/>
+      <circle r="29"/>
+    </g>
+    <!-- Glaze arc accent -->
+    <path d="M-112 0 A112 112 0 0 1 0 -112" fill="none" stroke="#F2EDE2" stroke-width="4" stroke-linecap="butt"/>
+  </g>
+
+  <!-- 3D-Printed Parametric Laminated Rib Shell (interlocking lower-right focal) -->
+  <g transform="translate(214 316)">
+    <!-- Solid backing plate for clean figure-ground contrast -->
+    <path d="M16 184 C44 58, 126 6, 212 12 C282 18, 326 78, 336 184 Z" fill="#141210"/>
+    <!-- Stacked parametric FDM contour ribs -->
+    <g fill="none" stroke-linecap="butt">
+      <path d="M30 176 C56 76, 130 28, 210 34 C272 38, 312 90, 322 176" stroke="#F2EDE2" stroke-width="4.5"/>
+      <path d="M44 176 C68 92, 134 48, 208 52 C264 56, 298 102, 308 176" stroke="#E8B24B" stroke-width="3.2"/>
+      <path d="M58 176 C80 108, 140 68, 206 72 C254 76, 286 114, 294 176" stroke="#F2EDE2" stroke-width="3.2"/>
+      <path d="M72 176 C92 122, 144 88, 204 92 C246 94, 272 126, 280 176" stroke="#D94E2A" stroke-width="3.2"/>
+      <path d="M88 176 C106 136, 150 108, 202 112 C238 114, 258 138, 266 176" stroke="#F2EDE2" stroke-width="3"/>
+      <path d="M106 176 C120 148, 156 128, 200 130 C228 132, 244 150, 250 176" stroke="#E8B24B" stroke-width="2.6"/>
+      <path d="M124 176 C136 158, 162 146, 198 148 C218 150, 228 160, 234 176" stroke="#F2EDE2" stroke-width="2.2"/>
+    </g>
+    <!-- Horizontal layer-step registration lines -->
+    <g stroke="#141210" stroke-width="1.6">
+      <line x1="12" y1="184" x2="342" y2="184" stroke="#F2EDE2" stroke-width="2.4"/>
+      <line x1="208" y1="12" x2="208" y2="184" stroke="#F2EDE2" stroke-opacity="0.4" stroke-width="1.2" stroke-dasharray="4 4"/>
+    </g>
+  </g>
+
+  <!-- Fabrication telemetry coordinates -->
+  <g fill="#141210" font-family="monospace" font-size="11.5" font-weight="700" letter-spacing="0.9">
+    <text x="64" y="534">WHEEL · 0.2MM LAYER</text>
+    <text x="536" y="534" text-anchor="end">MAKING LAB</text>
+  </g>
+
+  <!-- Safe-zone architectural caption plate -->
+  <g transform="translate(64 562)">
+    <line x1="0" y1="0" x2="472" y2="0" stroke="#141210" stroke-width="1.8"/>
+    <rect x="0" y="14" width="10" height="10" fill="#141210"/>
+    <text x="20" y="24" fill="#141210" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15.5" letter-spacing="2.2">POTTERY · 3D PRINT · CRAFT</text>
+    <text x="472" y="24" text-anchor="end" fill="#F2EDE2" font-family="monospace" font-size="13" font-weight="700">LAB</text>
+  </g>
+</svg>
