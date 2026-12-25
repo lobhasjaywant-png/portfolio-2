@@ -221,7 +221,7 @@ window.PORTFOLIO_DATA = {
       article: [
         'Open-source architectural tools and browser workbenches I build alongside studio coursework.',
         'Stackup High-Rise Workbench|A Three.js and 17-simulator web platform testing Indian NBC/DCR high-rise massing, cores and two-level basements live in the browser.',
-        '200sqft & Study Visualisers|Compact spatial calculators and B.Arch exam visualizers built to turn dense architectural theory and bylaws into interactive diagrams.',
+        'B.Arch 5th Sem PYQ Visualiser|Interactive animated web study guide covering 6 architecture subjects and 243 exam questions, built to turn dense theory and building bylaws into clear visual explainers.',
         'Explore the live public repositories here, or flip to Selected work for the full project stories.'
       ],
       blocks: [
