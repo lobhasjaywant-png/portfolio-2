@@ -9,7 +9,7 @@ window.PORTFOLIO_DATA = {
     jobTitle: 'Architectural & computational designer',
     knowsAbout: ['Architecture', 'BIM', 'Revit', 'Rhino & Grasshopper', 'Passive Design', 'Computational Tools'],
     githubUsername: 'lobhasjaywant-png',
-    contactEmail: ''
+    contactEmail: 'lobhas.jaywant@gmail.com'
   },
 
   stories: {
